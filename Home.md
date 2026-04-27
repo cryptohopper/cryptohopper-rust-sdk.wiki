@@ -9,6 +9,7 @@ Welcome. This wiki hosts deeper-dive material that doesn't belong in the README:
 - [[Error Handling|Error-Handling]] — every error code, when you'll see it, how to recover
 - [[Rate Limits|Rate-Limits]] — 429 retry logic, how to disable, custom back-off
 - [[Recipes]] — copyable patterns: tokio cancellation, for_each_concurrent fan-out, ErrorCode matching, custom reqwest::Client, serverless tuning
+- [[Comparison]] — same operations side-by-side across all 9 SDKs (Node, Python, Go, Ruby, Rust, PHP, Dart, Swift, CLI)
 
 ## Other resources
 
